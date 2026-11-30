@@ -34,7 +34,14 @@ O servidor escutará na porta 8080.
 
 ## Configuração
 - Banco de dados PostgreSQL é requerido.
-- Variáveis de ambiente para conexão a confirmar (não encontrado no código analisado).
+- As variáveis de ambiente esperadas para conexão com o banco são:
+  - `DB_HOST`: endereço do banco de dados
+  - `DB_PORT`: porta do banco (padrão 5432)
+  - `DB_USER`: usuário do banco
+  - `DB_PASSWORD`: senha do usuário
+  - `DB_NAME`: nome do banco de dados
+  
+- Certifique-se de definir essas variáveis antes de rodar a aplicação.
 
 ## Principais fluxos/endpoints
 - `GET /pokemons` - Lista pokémons paginados. Parâmetros query: `page` (padrão 1), `limit` (padrão 10, máximo 100).
